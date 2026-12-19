@@ -2,7 +2,9 @@
 
 An asymptotic all-dimension ($d \ge 2$) one-sided two-term Weyl upper bound and strict asymptotic Dirichlet Pólya inequality for smooth exterior-nontrapping domains (including all smooth weakly convex domains with flat faces or vanishing curvature, and smooth non-convex domains with two-step single-bounce shadow ratio $\rho_1(\Omega) > 100/119$, or $> 27/34$ via floor-controlled Vaaler $P_2$), together with an exact global anti-symplectic conjugacy $\Psi \circ \kappa = \beta^{-1} \circ \Psi$ and sharpened convex boundary constants $-B_d/2 + o(k^{d-1})$ (all $d \ge 2$) and $-3 B_2/5 + o(k)$ ($d = 2$) independent of Ivrii's higher-period billiard hypothesis. Accompanied by exact rational interval certificates in Python, reproducible C++17 2D Nyström BEM and 2D/3D ray-tracing verifiers (0 FMA, `-O0 == -O2` byte-identical), and a standalone zero-Mathlib Lean 4 formalization.
 
-Version 1.0, 2026-12-19.
+Version 1.0.1, 2026-12-19.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25428329.svg)](https://doi.org/10.5281/zenodo.25428329)
 
 ## Main Results
 
@@ -44,7 +46,7 @@ cd lean && lake build && lake env lean AxiomsCheck.lean && lake env leanchecker 
 
 ## Cite as
 
-M. Perreault, "Asymptotic Dirichlet Pólya Bounds for Smooth Convex and Large-Shadow Exterior-Nontrapping Domains via Positive-Operator Minorants", Version 1.0, 2026-12-19. https://github.com/mik-tf/polya-nonconvex-exterior-nontrapping (DOI to be added).
+M. Perreault, "Asymptotic Dirichlet Pólya Bounds for Smooth Convex and Large-Shadow Exterior-Nontrapping Domains via Positive-Operator Minorants", Version 1.0, 2026-12-19. https://github.com/mik-tf/polya-nonconvex-exterior-nontrapping (DOI: [10.5281/zenodo.25428329](https://doi.org/10.5281/zenodo.25428329)).
 
 ## License
 

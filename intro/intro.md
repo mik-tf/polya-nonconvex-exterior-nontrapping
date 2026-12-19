@@ -24,7 +24,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Pólya's conjecture; Dirichlet eigenvalues; Weyl law; non-convex domains; weakly convex domains; exterior scattering; positive-operator minorants; Lean 4.
 
-*Version 1.0, 2026-12-19. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-19. DOI: [doi:10.5281/zenodo.25428329](https://doi.org/10.5281/zenodo.25428329). This text is licensed under CC BY 4.0.*
 
 # From strictly convex mirrors to dented drums {#sec.dents}
 
