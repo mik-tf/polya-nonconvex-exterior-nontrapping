@@ -1,0 +1,42 @@
+=== Verification 2: 2D Nystrom BEM (Full Eigenspectrum, High-k, and Fixed-k Refinement) ===
+
+=== Part 1: Unit-Disk BEM-vs-Hankel Benchmark & Duality Consistency Check ===
+Disk k=20.3: W2= 103.02  N_D=  92  s_ext= 113.339  sum{x}=21.339  TrQ2+(BEM)=12.891  |BEM-exact|=1.95e-14  s_ext-TrQ2+= 100.45 (< W2, >= N_D)  lmin=-2.19e-16  Im1/B2=-0.4651
+Disk k=40.3: W2= 406.02  N_D= 389  s_ext= 426.339  sum{x}=37.339  TrQ2+(BEM)=25.250  |BEM-exact|=1.07e-14  s_ext-TrQ2+= 401.09 (< W2, >= N_D)  lmin=-5.50e-16  Im1/B2=-0.2941
+Disk k=60.3: W2= 909.02  N_D= 877  s_ext= 939.339  sum{x}=62.339  TrQ2+(BEM)=36.131  |BEM-exact|=1.21e-13  s_ext-TrQ2+= 903.21 (< W2, >= N_D)  lmin=-2.99e-16  Im1/B2=-0.2247
+
+=== Part 2: Non-Convex Obstacles (k = 20.3 .. 100.3, Exact Eigenvalues of Q_2^+(k)) ===
+Peanut eps=0.30   k= 20.3 N=280 ||S*S-I||=1.4e-15 Re1/B2=4.2274 Re2/B2=4.3504 Im1/B2=-0.4203 TrQ2+/B2=1.2498 1-TrQ2+/B2=-0.2498 lmin=-5.87e-16 trErr=8.9e-15 frobErr=6.8e-15
+Peanut eps=0.30   k= 40.3 N=400 ||S*S-I||=1.1e-14 Re1/B2=4.1415 Re2/B2=4.2582 Im1/B2=-0.2637 TrQ2+/B2=1.2154 1-TrQ2+/B2=-0.2154 lmin=-5.67e-16 trErr=2.1e-14 frobErr=1.3e-14
+Peanut eps=0.30   k= 60.3 N=520 ||S*S-I||=1.3e-14 Re1/B2=4.1068 Re2/B2=4.1107 Im1/B2=-0.2005 TrQ2+/B2=1.2081 1-TrQ2+/B2=-0.2081 lmin=-7.42e-16 trErr=1.4e-14 frobErr=8.1e-15
+Peanut eps=0.30   k= 80.3 N=600 ||S*S-I||=2.9e-14 Re1/B2=4.0873 Re2/B2=4.1688 Im1/B2=-0.1650 TrQ2+/B2=1.2103 1-TrQ2+/B2=-0.2103 lmin=-5.26e-16 trErr=7.1e-15 frobErr=1.6e-16
+Peanut eps=0.30   k=100.3 N=680 ||S*S-I||=2.4e-14 Re1/B2=4.0746 Re2/B2=4.1247 Im1/B2=-0.1419 TrQ2+/B2=1.2025 1-TrQ2+/B2=-0.2025 lmin=-2.10e-16 trErr=2.8e-14 frobErr=3.2e-15
+Peanut eps=0.45   k= 20.3 N=280 ||S*S-I||=1.9e-15 Re1/B2=4.1554 Re2/B2=4.1175 Im1/B2=-0.3800 TrQ2+/B2=1.2025 1-TrQ2+/B2=-0.2025 lmin=-4.49e-17 trErr=5.3e-15 frobErr=3.3e-15
+Peanut eps=0.45   k= 40.3 N=400 ||S*S-I||=1.4e-14 Re1/B2=4.0797 Re2/B2=4.0747 Im1/B2=-0.2374 TrQ2+/B2=1.1935 1-TrQ2+/B2=-0.1935 lmin=-1.50e-16 trErr=1.1e-14 frobErr=1.9e-15
+Peanut eps=0.45   k= 60.3 N=520 ||S*S-I||=1.7e-14 Re1/B2=4.0490 Re2/B2=4.0422 Im1/B2=-0.1803 TrQ2+/B2=1.1906 1-TrQ2+/B2=-0.1906 lmin=-6.27e-17 trErr=2.1e-14 frobErr=1.8e-15
+Peanut eps=0.45   k= 80.3 N=600 ||S*S-I||=3.8e-14 Re1/B2=4.0317 Re2/B2=4.0370 Im1/B2=-0.1484 TrQ2+/B2=1.1885 1-TrQ2+/B2=-0.1885 lmin=-2.47e-16 trErr=4.3e-14 frobErr=1.7e-14
+Peanut eps=0.45   k=100.3 N=680 ||S*S-I||=1.0e-12 Re1/B2=4.0204 Re2/B2=4.0188 Im1/B2=-0.1275 TrQ2+/B2=1.1869 1-TrQ2+/B2=-0.1869 lmin=-4.37e-16 trErr=0.0e+00 frobErr=1.0e-14
+4-lobe star 0.25  k= 20.3 N=320 ||S*S-I||=1.3e-15 Re1/B2=3.9514 Re2/B2=4.0351 Im1/B2=-0.3221 TrQ2+/B2=1.1536 1-TrQ2+/B2=-0.1536 lmin=-9.66e-17 trErr=7.1e-15 frobErr=7.0e-15
+4-lobe star 0.25  k= 40.3 N=440 ||S*S-I||=9.2e-15 Re1/B2=3.8952 Re2/B2=4.0812 Im1/B2=-0.1968 TrQ2+/B2=1.1533 1-TrQ2+/B2=-0.1533 lmin=-5.49e-17 trErr=1.4e-14 frobErr=4.8e-15
+4-lobe star 0.25  k= 60.3 N=560 ||S*S-I||=1.3e-14 Re1/B2=3.8722 Re2/B2=3.9300 Im1/B2=-0.1478 TrQ2+/B2=1.1476 1-TrQ2+/B2=-0.1476 lmin=-4.18e-16 trErr=7.1e-15 frobErr=1.3e-14
+4-lobe star 0.25  k= 80.3 N=640 ||S*S-I||=2.6e-14 Re1/B2=3.8592 Re2/B2=3.9287 Im1/B2=-0.1207 TrQ2+/B2=1.1456 1-TrQ2+/B2=-0.1456 lmin=-9.45e-17 trErr=0.0e+00 frobErr=1.4e-15
+4-lobe star 0.25  k=100.3 N=720 ||S*S-I||=3.5e-14 Re1/B2=3.8507 Re2/B2=3.8416 Im1/B2=-0.1032 TrQ2+/B2=1.1380 1-TrQ2+/B2=-0.1380 lmin=-2.85e-16 trErr=2.8e-14 frobErr=9.9e-15
+5-lobe star 0.25  k= 20.3 N=320 ||S*S-I||=2.9e-15 Re1/B2=3.7080 Re2/B2=3.9335 Im1/B2=-0.2814 TrQ2+/B2=1.1250 1-TrQ2+/B2=-0.1250 lmin=-4.56e-16 trErr=1.8e-15 frobErr=1.0e-14
+5-lobe star 0.25  k= 40.3 N=440 ||S*S-I||=9.5e-15 Re1/B2=3.6628 Re2/B2=3.6572 Im1/B2=-0.1696 TrQ2+/B2=1.0686 1-TrQ2+/B2=-0.0686 lmin=-6.88e-16 trErr=0.0e+00 frobErr=2.4e-14
+5-lobe star 0.25  k= 60.3 N=560 ||S*S-I||=1.2e-14 Re1/B2=3.6443 Re2/B2=3.7071 Im1/B2=-0.1264 TrQ2+/B2=1.0822 1-TrQ2+/B2=-0.0822 lmin=-8.24e-17 trErr=5.0e-14 frobErr=3.5e-15
+5-lobe star 0.25  k= 80.3 N=640 ||S*S-I||=2.3e-14 Re1/B2=3.6339 Re2/B2=3.7166 Im1/B2=-0.1027 TrQ2+/B2=1.0808 1-TrQ2+/B2=-0.0808 lmin=-1.37e-15 trErr=0.0e+00 frobErr=3.6e-14
+5-lobe star 0.25  k=100.3 N=720 ||S*S-I||=3.3e-14 Re1/B2=3.6271 Re2/B2=3.5909 Im1/B2=-0.0876 TrQ2+/B2=1.0684 1-TrQ2+/B2=-0.0684 lmin=-5.92e-16 trErr=9.9e-14 frobErr=4.7e-14
+
+=== Part 3: Empirical Power-Law Decay Fit of |Im Tr(S - I) / B_2| (k in [20.3, 100.3]) ===
+  Decay fit Peanut eps=0.30  : |Im Tr(S-I)/B2| ~ 3.253 * k^(-0.680)  (k=20.3..100.3: -0.4203 -> -0.1419)
+  Decay fit Peanut eps=0.45  : |Im Tr(S-I)/B2| ~ 2.971 * k^(-0.683)  (k=20.3..100.3: -0.3800 -> -0.1275)
+  Decay fit 4-lobe star 0.25 : |Im Tr(S-I)/B2| ~ 2.747 * k^(-0.713)  (k=20.3..100.3: -0.3221 -> -0.1032)
+  Decay fit 5-lobe star 0.25 : |Im Tr(S-I)/B2| ~ 2.537 * k^(-0.731)  (k=20.3..100.3: -0.2814 -> -0.0876)
+
+=== Part 4: Fixed-k (k = 100.3) +25% N & M_theta Discretization Refinement ===
+Peanut eps=0.30   k=100.3 N:680->852 M:340->426 | ||S*S-I||=3.7e-14 |dTrQ2+/B2|=6.66e-16 |dRe1/B2|=0.00e+00 |dIm1/B2|=2.22e-16 frobErr=2.2e-14
+Peanut eps=0.45   k=100.3 N:680->852 M:340->426 | ||S*S-I||=3.8e-14 |dTrQ2+/B2|=1.11e-15 |dRe1/B2|=5.33e-15 |dIm1/B2|=1.08e-13 frobErr=1.4e-14
+4-lobe star 0.25  k=100.3 N:720->900 M:340->426 | ||S*S-I||=3.5e-14 |dTrQ2+/B2|=1.11e-15 |dRe1/B2|=4.00e-15 |dIm1/B2|=4.86e-16 frobErr=2.9e-14
+5-lobe star 0.25  k=100.3 N:720->900 M:340->426 | ||S*S-I||=3.4e-14 |dTrQ2+/B2|=1.18e-11 |dRe1/B2|=1.18e-11 |dIm1/B2|=1.75e-11 frobErr=5.9e-16
+
+ALL 2D NYSTROM BEM NON-CONVEX, BENCHMARK, EIGENSPECTRUM, HIGH-K, AND REFINEMENT CHECKS PASSED.

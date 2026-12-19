@@ -1,0 +1,33 @@
+{
+  "title": "Asymptotic Dirichlet Pólya Bounds for Smooth Convex and Large-Shadow Exterior-Nontrapping Domains via Positive-Operator Minorants",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/polya-nonconvex-exterior-nontrapping",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "Let d >= 2 and let Omega in R^d be a bounded open domain with smooth boundary and connected exterior that is exterior-nontrapping in the Melrose-Sjostrand generalized-geodesic sense (including every smooth weakly convex domain, with flat faces and vanishing curvature allowed, and every smooth strictly star-shaped domain). Assuming established inside-outside spectral duality and classical two-term exterior scattering-phase asymptotics, and without any convexity, strict curvature, symmetry, real-analyticity, or periodic interior billiard hypothesis, we construct the explicit rational non-negative degree-2 trigonometric minorant P_2^+(x) = (1 - cos(2 pi x))(9/25 + (1/8) cos(2 pi x) - (3/25) sin(2 pi x)) with 0 <= P_2^+(x) <= {x} and exact mean 119/400 > 1/4. Because the trace-class scattering operator Q_2^+(k) = P_2^+(-Theta(k)/(2 pi)) is positive semidefinite, its coherent-state trace drops the deep exterior, glancing set, and multi-bounce cavities with zero error, requiring only a single-bounce transverse Gaussian beam reflection lemma on the two-step single-bounce set. Writing rho_1(Omega) for the two-step single-bounce shadow ratio, we prove in all dimensions d >= 2 an asymptotic one-sided two-term Weyl bound establishing strict asymptotic Dirichlet Pólya N_D(Omega, k^2) < W_d(Omega, k^2) for all sufficiently large k >= K_0(Omega) (non-effective) whenever rho_1(Omega) > 100/119 (and > 27/34 via floor-controlled Vaaler P_2, using an exact 3-square proof that P_2 > -1/14), covering all smooth weakly convex domains in R^d and a C^2-open neighborhood of every smooth strictly convex body. On smooth convex domains we also establish the exact global anti-symplectic conjugacy Psi o kappa = beta^{-1} o Psi and sharpened two-term boundary constants -B_d/2 + o(k^{d-1}) in all d >= 2 (via Vorobets) and -3 B_2/5 + o(k) in d = 2 (via Glutsyuk-Kudryashov) independently of Ivrii's higher-period hypothesis. Exact rational identities, non-negativity of P_2^+, the algebraic floor P_2 >= -1/14, all eight special-angle inequalities feeding Lemma 1, positive-operator trace drop, and conditional master assemblies are machine-checked in a standalone zero-Mathlib Lean 4 (v4.36.0) package (PolyaNonconvex, 3,405 lines, 33 theorems, zero sorry, leanchecker exit 0), corroborated by reproducible C++17 2D Nystrom BEM and 2D/3D ray-tracing verifiers.",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Pólya's conjecture",
+    "Dirichlet Laplacian",
+    "Weyl asymptotics",
+    "non-convex domains",
+    "exterior-nontrapping obstacles",
+    "exterior scattering",
+    "positive-operator minorants",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

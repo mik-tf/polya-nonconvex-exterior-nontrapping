@@ -1,0 +1,4 @@
+Exact rational algebra (P_2^+, Vaaler P_2/P_3/P_4, thresholds 100/119 & 27/34): PASS
+SHA-256 digest verification (15/15 files in results/SHA256SUMS.txt): PASS
+Archived C++17 (-O0 == -O2, 0 FMA), Python, BEM refinement, and Lean 4 (33 theorems, leanchecker exit 0) logs: PASS
+ALL CROSSCHECKS PASSED.

@@ -1,0 +1,7 @@
+command: lake env leanchecker PolyaNonconvex
+toolchain: Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+platform: Linux 6.8.0-155-generic x86_64
+timestamp_utc: 2026-12-19T17:02:17Z
+exit_code: 0
+--- raw stdout/stderr ---
+--- end ---

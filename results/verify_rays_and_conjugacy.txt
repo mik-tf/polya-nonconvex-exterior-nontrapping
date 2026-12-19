@@ -1,0 +1,32 @@
+=== Part A1: 2D Exact-Shadow Quadrature & Indicator Quantization Check (N = 120, 240, 480) ===
+2D disk            hull_q=1.00000 | N=120:(1.00000,1.00000) N=240:(1.00000,1.00000) N=480:(1.00000,1.00000) |drho|=2.97e-12 |drho1|=3.73e-12
+2D peanut e=0.25   hull_q=0.99988 | N=120:(0.99990,0.99990) N=240:(0.99988,0.99971) N=480:(0.99988,0.99967) |drho|=1.54e-06 |drho1|=4.31e-05
+2D peanut e=0.45   hull_q=0.98740 | N=120:(0.98744,0.96417) N=240:(0.98741,0.96410) N=480:(0.98740,0.96391) |drho|=2.65e-06 |drho1|=1.83e-04
+2D peanut e=0.65   hull_q=0.95365 | N=120:(0.95369,0.88542) N=240:(0.95366,0.88299) N=480:(0.95365,0.88380) |drho|=2.93e-06 |drho1|=8.16e-04
+2D 4-star e=0.25   hull_q=0.94937 | N=120:(0.94944,0.85699) N=240:(0.94939,0.86256) N=480:(0.94937,0.86104) |drho|=4.94e-06 |drho1|=1.52e-03
+2D 5-star e=0.25   hull_q=0.89602 | N=120:(0.89610,0.72357) N=240:(0.89604,0.71838) N=480:(0.89602,0.71721) |drho|=5.24e-06 |drho1|=1.17e-03
+
+=== Part A2: Full 2D Non-Convex Ray Geometry Table (480 x 480 Shadow-Adapted Grid) ===
+2D disk            kmin= +1.00 |dO|=6.2832 maxB=1 trap=0 rho_hq=1.00000 rho_ray=1.00000 rho1=1.00000 P2+=-0.1900 P2safe=-0.3333
+2D peanut e=0.25   kmin= -0.44 |dO|=6.6645 maxB=3 trap=0 rho_hq=0.99988 rho_ray=0.99988 rho1=0.99967 P2+=-0.1896 P2safe=-0.3328
+2D peanut e=0.35   kmin= -1.78 |dO|=7.0118 maxB=6 trap=0 rho_hq=0.99667 rho_ray=0.99667 rho1=0.99058 P2+=-0.1788 P2safe=-0.3190
+2D peanut e=0.45   kmin= -4.13 |dO|=7.4515 maxB=9 trap=0 rho_hq=0.98740 rho_ray=0.98740 rho1=0.96391 P2+=-0.1471 P2safe=-0.2785
+2D peanut e=0.55   kmin= -8.64 |dO|=7.9706 maxB=8 trap=0 rho_hq=0.97253 rho_ray=0.97254 rho1=0.92178 P2+=-0.0969 P2safe=-0.2145
+2D peanut e=0.65   kmin=-18.37 |dO|=8.5578 maxB=7 trap=0 rho_hq=0.95365 rho_ray=0.95365 rho1=0.88380 P2+=-0.0517 P2safe=-0.1584
+2D kidney(.25,.12) kmin= -3.65 |dO|=6.8392 maxB=8 trap=0 rho_hq=0.99372 rho_ray=0.99372 rho1=0.98207 P2+=-0.1687 P2safe=-0.3061
+2D kidney(.35,.15) kmin= -9.00 |dO|=7.2542 maxB=14 trap=0 rho_hq=0.98219 rho_ray=0.98219 rho1=0.94820 P2+=-0.1284 P2safe=-0.2546
+2D 4-star e=0.25   kmin= -5.78 |dO|=7.6548 maxB=9 trap=0 rho_hq=0.94937 rho_ray=0.94937 rho1=0.86104 P2+=-0.0246 P2safe=-0.1228
+2D 5-star e=0.25   kmin= -9.78 |dO|=8.2981 maxB=12 trap=0 rho_hq=0.89602 rho_ray=0.89602 rho1=0.71721 P2+=+0.1465 P2safe=+0.0948
+
+=== Part B: 3D Non-Convex Peanuts r = 1 + eps*P_2(cos theta) (150,000 rays + 1-sigma SE) ===
+3D peanut e=0.35 |dO|=13.7578 maxB=2 trap=0 rho=0.9977+-0.0025 rho1=0.9977+-0.0025 P2+coeff=-0.1872
+3D peanut e=0.50 |dO|=14.9299 maxB=6 trap=0 rho=0.9963+-0.0028 rho1=0.9939+-0.0028 P2+coeff=-0.1827
+3D peanut e=0.65 |dO|=16.4321 maxB=7 trap=0 rho=0.9925+-0.0030 rho1=0.9825+-0.0030 P2+coeff=-0.1692
+
+=== Part C: 3D Triaxial Ellipsoid (1.5, 1.2, 0.9) Independent Conjugacy & Symplectic Jacobian ===
+max ||beta(beta^{-1}(x,v)) - (x,v)||               = 1.695e-15
+max ||Psi_indep(kappa_indep(z)) - beta^{-1}(Psi)|| = 5.095e-12 (2,000 rays, independent solver)
+max ||Psi_indep(kappa_indep^5(z)) - beta^{-5}(Psi)|| = 5.497e-10
+max ||Psi^* varpi_B + varpi_can||_max (4x4 Jac)    = 2.885e-10 (1,000 points)
+max |det(Psi^* varpi_B) - 1| (Liouville volume)    = 7.005e-10 (1,000 points)
+ALL 3D INDEPENDENT CONJUGACY & ANTI-SYMPLECTIC JACOBIAN CHECKS PASSED.

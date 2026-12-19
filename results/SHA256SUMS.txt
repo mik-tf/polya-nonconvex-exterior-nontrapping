@@ -1,0 +1,19 @@
+# Reproducible Build & Verification SHA-256 Digest
+# Platform: Linux 6.8.0-155-generic x86_64 | Date (UTC): 2026-12-19
+# Raw compiler, FMA=0, and -O0==-O2 parity log hashed below: build_and_parity.log
+# Raw Lean 4 axioms and leanchecker logs hashed below: ../lean/axioms_check.txt, ../lean/leanchecker.txt
+ef13a64dfb352f218c6a5024ee73037a5b7b3aab31f72fb6308beb223692c0f1  ../code/verify_p2plus_and_vaaler.py
+bf7ce38da8a8790cf88e6ee5402809fd5565640557b1389a715c6e0979aed2d8  ../code/verify_bem_nonconvex.cpp
+9d0479af3c9ee666197a9538e10e5571c6c9a1d8e3f1dc913275d1d840ec5ae9  ../code/verify_rays_and_conjugacy.cpp
+987d4651e42daffc07364757dde5426b1605bd1c57a28aeb0ebb4a9b74f7403f  ../code/make_figures.py
+ff0c130545f287b4f123993f7630e8c2b4b5a1f41d858949b58fe444c555f90a  ../lean/PolyaNonconvex.lean
+7fd5dadc61b4eef0217167d068c61d2564b559823e1d4cfb513af53e25322ed3  ../lean/PolyaNonconvex/OrderedField.lean
+852cf130110b582c710f3f58c8803b391815b1dbf8367279918f3e7c64bbae3c  ../lean/PolyaNonconvex/PositiveMinorant.lean
+af51882de0d66c18d84148120127d04d2de966733cb030096d116c4b477c5d97  ../lean/PolyaNonconvex/PositiveOperatorAssembly.lean
+7e960745d6fd228298959a88ffa99f2c1478e47da2d40d7c76a6fb72e281add2  ../lean/AxiomsCheck.lean
+f516fbe621fdd01e59d385bc4ea38c8e966f0fc8029a720b43a82e6ec394ffc0  ../lean/axioms_check.txt
+296ac61f1f8e64d7be32869d62efd6f0b86af610bc874fa7a1dbe723a2e37d8b  ../lean/leanchecker.txt
+4eb5b2c3a58169f3089724e893828d114cfa9535dbcb86c29117a1c61fdbd5c2  verify_p2plus_and_vaaler.txt
+97b9837c6e3a54a7d21d00cf65b74e47aaf7a350dcbfc5659b9c0527953e3037  verify_bem_nonconvex.txt
+fc2b8133f2d3e0990b887634868c009dbb017e050350c6c6504598286a7aebdf  verify_rays_and_conjugacy.txt
+226364136cc93ad66d162cdfd8cce6be40d7d9a386bd2ac11ce116f8bf284420  build_and_parity.log
